@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="TOP_CENTER" prefHeight="500" prefWidth="600"
+      spacing="15" xmlns="http://javafx.com/javafx/25"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="org.agenda1.ContatosController">
+
+    <padding>
+        <Insets top="20" bottom="20" left="20" right="20"/>
+    </padding>
+
+    <!-- CAMPOS DE TEXTO -->
+    <VBox spacing="10" prefWidth="500">
+
+        <TextField fx:id="campoNome" promptText="Nome"/>
+        <TextField fx:id="campoTelefone" promptText="Telefone"/>
+        <TextField fx:id="campoEmail" promptText="Email"/>
+
+    </VBox>
+
+    <!-- BOTÕES -->
+    <HBox spacing="15">
+        <Button text="Adicionar Contato" onAction="#adicionarContato"/>
+        <Button text="Editar Contato" onAction="#editarContato"/>
+        <Button text="Excluir Contato" onAction="#excluirContato"/>
+    </HBox>
+
+    <!-- TABELA DE CONTATOS -->
+    <TableView fx:id="tabelaContatos" prefHeight="300" prefWidth="500">
+
+        <columns>
+            <TableColumn fx:id="colNome" prefWidth="150" text="Nome"/>
+            <TableColumn fx:id="colTelefone" prefWidth="150" text="Telefone"/>
+            <TableColumn fx:id="colEmail" prefWidth="200" text="Email"/>
+        </columns>
+
+    </TableView>
+
+</VBox>
